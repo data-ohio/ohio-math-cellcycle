@@ -11,4 +11,5 @@ Students:
 External, graduate:
 * Aldalnaser Algoud
 
-The folder **influence-asymmetric-paper** contains code and supporting materials for the manuscript *The influence of asymmetric division on temporal clustering in the cell cycle*, which was submitted in 2026.
+The folder **influence-asymmetric-paper** contains code and supporting materials for the manuscript *The influence of asymmetric division on temporal clustering in the
+cell cycle and population observables*, which was submitted in 2026.
